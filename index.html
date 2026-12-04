@@ -429,6 +429,19 @@
         max-width: 44ch;
         margin-top: 28px;
       }
+      .hero-consult {
+        margin-top: 24px;
+      }
+      .hero-consult p {
+        margin-bottom: 12px;
+        max-width: 36em;
+        color: var(--ash);
+        font-size: 16px;
+        line-height: 1.75;
+      }
+      .hero-consult .btn {
+        padding: 12px 22px;
+      }
       .namecard {
         margin-top: 34px;
         padding-top: 26px;
@@ -1576,6 +1589,14 @@
             <p class="hero-sub">
               フルマラソン71回。100kmウルトラ17回。創業19年。そしてAIで、自分を16.7人分にした。鍛え続ける経営者、鈴木章裕です。
             </p>
+            <div class="hero-consult">
+              <p>商談後のメール、毎週の営業報告、提案書づくり。AIで時間を減らしたい仕事を一つお聞かせください。</p>
+              <a class="btn btn-fill"
+                 href="https://www.comix.co.jp/contact/"
+                 data-cta="hero_consult">
+                自社のAI活用を相談する<span class="arw" aria-hidden="true">→</span>
+              </a>
+            </div>
             <div class="namecard">
               <p class="name-ja">鈴木 章裕</p>
               <p class="name-en">
@@ -2448,6 +2469,17 @@
         try {
           if (utm.utm_source)
             sessionStorage.setItem("comixUtm", JSON.stringify(utm));
+          else if (document.referrer && new URL(document.referrer).origin === "https://note.com") {
+            var article = new URL(document.referrer).pathname.match(
+              /^\/comix_ceo162230\/n\/(n[0-9a-f]{12})\/?$/,
+            );
+            utm = {
+              utm_source: "note",
+              utm_medium: "referral",
+              utm_campaign: "ai_consult_20261125",
+              utm_content: article ? article[1] + "_profile" : "profile_referral",
+            };
+          }
           else utm = JSON.parse(sessionStorage.getItem("comixUtm") || "{}");
         } catch (e) {}
         if (!utm.utm_source)

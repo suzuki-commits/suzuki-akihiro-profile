@@ -3,6 +3,7 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="robots" content="noindex,nofollow" />
     <title>鈴木章裕｜株式会社コミクス代表取締役</title>
     <meta
       name="description"
@@ -1556,6 +1557,844 @@
           padding-left: 18px;
         }
       }
+
+      /* ============ skill map (v2) ============ */
+      :root {
+        --self: #fb4113;
+        --auto: #5aa9e6;
+        --duo-grad: linear-gradient(90deg, #fb4113, #5aa9e6);
+      }
+      #skills [hidden] {
+        display: none !important;
+      }
+      .hero-map {
+        display: inline-flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 6px 14px;
+        margin-top: 22px;
+        padding: 12px 18px;
+        border: 1px solid var(--edge);
+        background: rgba(26, 28, 33, 0.6);
+        font-size: 18px;
+        font-weight: 500;
+        line-height: 1.6;
+        color: var(--bone);
+        transition:
+          border-color 0.25s var(--ease),
+          color 0.25s var(--ease);
+      }
+      .hero-map b {
+        font-family: var(--f-num);
+        font-weight: 400;
+        font-size: 24px;
+        color: var(--ember);
+        margin: 0 2px;
+      }
+      .hero-map-tag {
+        font-family: var(--f-mono);
+        font-size: 17px;
+        letter-spacing: 0.12em;
+        color: var(--auto);
+      }
+      .hero-map .arw {
+        font-family: var(--f-mono);
+        color: var(--ember);
+      }
+      .hero-map:hover {
+        border-color: var(--ember);
+      }
+      .sk-lead b {
+        color: var(--bone);
+        font-weight: 700;
+      }
+      .sk-lanes {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: clamp(14px, 1.6vw, 20px);
+        margin-top: clamp(40px, 4.6vw, 60px);
+      }
+      .sk-lane {
+        position: relative;
+        background: var(--steel);
+        border: 1px solid var(--line);
+        padding: clamp(26px, 2.8vw, 34px) clamp(22px, 2.4vw, 30px);
+      }
+      .sk-lane::before {
+        content: "";
+        position: absolute;
+        left: -1px;
+        right: -1px;
+        top: -1px;
+        height: 4px;
+        background: var(--lane);
+      }
+      .sk-lane[data-lane="self"],
+      .sk-step[data-lane="self"],
+      .sk-card[data-lane="self"],
+      .sk-dlg[data-lane="self"] {
+        --lane: var(--self);
+        --lane-tx: var(--self);
+      }
+      .sk-lane[data-lane="duo"],
+      .sk-step[data-lane="duo"],
+      .sk-card[data-lane="duo"],
+      .sk-dlg[data-lane="duo"] {
+        --lane: var(--duo-grad);
+        --lane-tx: #f3b48f;
+      }
+      .sk-lane[data-lane="auto"],
+      .sk-step[data-lane="auto"],
+      .sk-card[data-lane="auto"],
+      .sk-dlg[data-lane="auto"] {
+        --lane: var(--auto);
+        --lane-tx: var(--auto);
+      }
+      .sk-lane-tag {
+        font-family: var(--f-mono);
+        font-size: 17px;
+        letter-spacing: 0.14em;
+        color: var(--lane-tx);
+        line-height: 1.6;
+      }
+      .sk-lane h3 {
+        font-family: var(--f-disp);
+        font-weight: 400;
+        font-size: clamp(28px, 3vw, 38px);
+        line-height: 1.3;
+        color: var(--bone);
+        margin-top: 12px;
+      }
+      .sk-lane-desc {
+        font-size: 18px;
+        line-height: 1.9;
+        color: var(--ash);
+        margin-top: 12px;
+      }
+      .sk-lane-n {
+        display: flex;
+        align-items: baseline;
+        gap: 8px;
+        margin-top: 18px;
+      }
+      .sk-lane-n .num {
+        font-size: clamp(48px, 5vw, 64px);
+        color: var(--bone);
+      }
+      .sk-total {
+        margin-top: 22px;
+        font-family: var(--f-mono);
+        font-size: 17px;
+        letter-spacing: 0.06em;
+        line-height: 1.9;
+        color: var(--ash);
+      }
+      .sk-total b {
+        color: var(--bone);
+        font-weight: 500;
+      }
+
+      /* purpose */
+      .sk-hint {
+        font-size: 18px;
+        color: var(--ash);
+        margin-top: 14px;
+        line-height: 1.9;
+      }
+      .sk-pbtns {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px;
+        margin-top: 18px;
+      }
+      .sk-pbtn {
+        display: inline-flex;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 2px;
+        border: 1px solid var(--edge);
+        background: rgba(26, 28, 33, 0.75);
+        color: var(--bone);
+        padding: 12px 20px 13px;
+        font-size: 18px;
+        font-weight: 700;
+        line-height: 1.5;
+        letter-spacing: 0.03em;
+        text-align: left;
+        cursor: pointer;
+        transition:
+          border-color 0.25s var(--ease),
+          background 0.25s var(--ease),
+          color 0.25s var(--ease),
+          transform 0.25s var(--ease);
+      }
+      .sk-pbtn small {
+        font-family: var(--f-mono);
+        font-size: 17px;
+        font-weight: 400;
+        color: var(--ash);
+        letter-spacing: 0.04em;
+      }
+      .sk-pbtn:hover {
+        border-color: var(--ember);
+        transform: translateY(-2px);
+      }
+      .sk-pbtn[aria-pressed="true"] {
+        background: linear-gradient(100deg, var(--ember), var(--ember2));
+        border-color: transparent;
+        color: #160805;
+      }
+      .sk-pbtn[aria-pressed="true"] small {
+        color: #3a1206;
+      }
+      .sk-reco {
+        margin-top: 18px;
+        padding: 22px 24px;
+        border-left: 3px solid var(--ember);
+        background: rgba(26, 28, 33, 0.7);
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        justify-content: space-between;
+        gap: 16px 28px;
+      }
+      .sk-reco-tx {
+        flex: 1 1 420px;
+        font-size: 18px;
+        line-height: 1.9;
+        color: var(--ash);
+      }
+      .sk-reco-tx b {
+        display: block;
+        color: var(--bone);
+        font-size: 20px;
+        font-weight: 700;
+      }
+      .sk-reco .btn {
+        padding: 14px 26px;
+        font-size: 18px;
+      }
+
+      /* controls */
+      .sk-ctrl {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        justify-content: space-between;
+        gap: 14px 20px;
+        margin-top: clamp(40px, 4.4vw, 56px);
+      }
+      .sk-tabs {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 8px;
+      }
+      .sk-tab {
+        font-family: var(--f-body);
+        font-size: 17px;
+        font-weight: 500;
+        line-height: 1.5;
+        color: var(--ash);
+        background: transparent;
+        border: 1px solid var(--line);
+        padding: 8px 14px;
+        cursor: pointer;
+        transition:
+          color 0.2s var(--ease),
+          border-color 0.2s var(--ease);
+      }
+      .sk-tab:hover {
+        color: var(--bone);
+        border-color: var(--edge);
+      }
+      .sk-tab[aria-pressed="true"] {
+        color: var(--bone);
+        border-color: var(--ember);
+        background: rgba(251, 65, 19, 0.1);
+      }
+      .sk-search {
+        display: block;
+        max-width: 100%;
+      }
+      .sk-search input {
+        width: 400px;
+        max-width: 100%;
+        background: var(--steel);
+        border: 1px solid var(--edge);
+        color: var(--bone);
+        padding: 12px 16px;
+        font-size: 17px;
+        line-height: 1.5;
+        border-radius: 0;
+      }
+      .sk-search input::placeholder {
+        color: #7d828c;
+      }
+      .sk-status {
+        margin-top: 16px;
+        font-family: var(--f-mono);
+        font-size: 17px;
+        letter-spacing: 0.04em;
+        color: var(--ash);
+        line-height: 1.8;
+        min-height: 1.8em;
+      }
+      .sk-status b {
+        color: var(--ember);
+        font-weight: 500;
+      }
+      .sk-legend {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 8px 22px;
+        margin-top: 10px;
+        font-family: var(--f-mono);
+        font-size: 17px;
+        color: var(--ash);
+        line-height: 1.7;
+      }
+      .sk-legend span {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+      }
+      .sk-legend i {
+        display: inline-block;
+        width: 22px;
+        height: 5px;
+      }
+      .sk-legend .lg-self {
+        background: var(--self);
+      }
+      .sk-legend .lg-duo {
+        background: var(--duo-grad);
+      }
+      .sk-legend .lg-auto {
+        background: var(--auto);
+      }
+      .sk-legend .lg-dot {
+        width: 9px;
+        height: 9px;
+        border-radius: 50%;
+        background: var(--bone);
+      }
+
+      /* map */
+      .sk-map {
+        --skcols: minmax(200px, 0.85fr) repeat(3, minmax(0, 1.4fr));
+        margin-top: 18px;
+        border: 1px solid var(--line);
+        background: rgba(16, 17, 20, 0.55);
+      }
+      .sk-head {
+        display: grid;
+        grid-template-columns: var(--skcols);
+        background: var(--steel);
+      }
+      .sk-head span {
+        padding: 14px 18px 12px;
+        font-family: var(--f-mono);
+        font-size: 17px;
+        letter-spacing: 0.08em;
+        color: var(--ash);
+        line-height: 1.5;
+        border-left: 1px solid var(--line);
+        border-top: 4px solid transparent;
+      }
+      .sk-head span:first-child {
+        border-left: 0;
+      }
+      .sk-head .h-self {
+        border-top-color: var(--self);
+        color: var(--bone);
+      }
+      .sk-head .h-duo {
+        border-image: var(--duo-grad) 1;
+        border-image-width: 4px 0 0 0;
+        color: var(--bone);
+      }
+      .sk-head .h-auto {
+        border-top-color: var(--auto);
+        color: var(--bone);
+      }
+      .sk-row {
+        display: grid;
+        grid-template-columns: var(--skcols);
+        border-top: 1px solid var(--line);
+      }
+      .sk-dom {
+        padding: 20px 18px;
+        background: rgba(26, 28, 33, 0.6);
+      }
+      .sk-dom-no {
+        font-family: var(--f-mono);
+        font-size: 17px;
+        letter-spacing: 0.12em;
+        color: var(--ember);
+        line-height: 1.4;
+      }
+      .sk-dom h3 {
+        font-weight: 700;
+        font-size: 20px;
+        line-height: 1.5;
+        color: var(--bone);
+        margin-top: 6px;
+        letter-spacing: 0.02em;
+      }
+      .sk-dom p {
+        font-size: 17px;
+        line-height: 1.7;
+        color: var(--ash);
+        margin-top: 4px;
+      }
+      .sk-cell {
+        padding: 16px;
+        display: flex;
+        flex-wrap: wrap;
+        align-content: flex-start;
+        gap: 8px;
+        border-left: 1px solid var(--line);
+      }
+      .sk-cell-lab {
+        display: none;
+      }
+      .sk-none {
+        font-family: var(--f-mono);
+        font-size: 17px;
+        color: var(--edge);
+        padding: 8px 4px;
+      }
+      .sk-chip {
+        position: relative;
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        font-size: 17px;
+        font-weight: 500;
+        line-height: 1.45;
+        color: var(--bone);
+        text-align: left;
+        background: rgba(16, 17, 20, 0.7);
+        border: 1px solid var(--edge);
+        padding: 8px 12px 8px 15px;
+        cursor: pointer;
+        transition:
+          opacity 0.3s var(--ease),
+          border-color 0.25s var(--ease),
+          background 0.25s var(--ease),
+          box-shadow 0.3s var(--ease),
+          transform 0.25s var(--ease);
+      }
+      .sk-chip::before {
+        content: "";
+        position: absolute;
+        left: -1px;
+        top: -1px;
+        bottom: -1px;
+        width: 4px;
+        background: var(--chip-c);
+      }
+      .sk-chip[data-lane="self"] {
+        --chip-c: var(--self);
+        --chip-glow: rgba(251, 65, 19, 0.16);
+      }
+      .sk-chip[data-lane="duo"] {
+        --chip-c: linear-gradient(180deg, #fb4113, #5aa9e6);
+        --chip-glow: rgba(243, 180, 143, 0.12);
+      }
+      .sk-chip[data-lane="auto"] {
+        --chip-c: var(--auto);
+        --chip-glow: rgba(90, 169, 230, 0.16);
+      }
+      .sk-chip:hover,
+      .sk-chip:focus-visible {
+        border-color: var(--ash);
+        transform: translateY(-2px);
+      }
+      .sk-chip .sk-dot {
+        flex: none;
+        width: 8px;
+        height: 8px;
+        border-radius: 50%;
+        background: var(--bone);
+        opacity: 0.85;
+      }
+      .sk-chip.is-dim {
+        opacity: 0.24;
+      }
+      .sk-chip.is-lit {
+        background: var(--chip-glow);
+        border-color: var(--bone);
+        box-shadow:
+          0 0 0 1px rgba(237, 234, 227, 0.25),
+          0 10px 26px rgba(0, 0, 0, 0.45);
+      }
+      .sk-empty {
+        margin-top: 18px;
+        padding: 22px 24px;
+        border: 1px dashed var(--edge);
+        font-size: 18px;
+        color: var(--ash);
+        line-height: 1.9;
+      }
+
+      /* flow: how skills connect in one deal */
+      .sk-flow {
+        display: grid;
+        grid-template-columns: repeat(5, 1fr);
+        gap: clamp(12px, 1.4vw, 18px);
+        margin-top: 26px;
+        counter-reset: skstep;
+      }
+      .sk-step {
+        position: relative;
+        background: var(--steel);
+        border: 1px solid var(--line);
+        padding: 22px 20px 24px;
+      }
+      .sk-step::before {
+        content: "";
+        position: absolute;
+        left: -1px;
+        right: -1px;
+        top: -1px;
+        height: 4px;
+        background: var(--lane);
+      }
+      .sk-step-when {
+        font-family: var(--f-mono);
+        font-size: 17px;
+        letter-spacing: 0.1em;
+        color: var(--lane-tx);
+        line-height: 1.5;
+      }
+      .sk-step h4 {
+        font-weight: 700;
+        font-size: 19px;
+        line-height: 1.6;
+        color: var(--bone);
+        margin-top: 10px;
+      }
+      .sk-step p {
+        font-size: 17px;
+        line-height: 1.85;
+        color: var(--ash);
+        margin-top: 8px;
+      }
+      .sk-step-who {
+        display: inline-block;
+        margin-top: 12px;
+        font-family: var(--f-mono);
+        font-size: 17px;
+        color: var(--lane-tx);
+        border: 1px solid var(--line);
+        padding: 2px 10px;
+      }
+
+      /* full list */
+      .sk-all {
+        margin-top: clamp(40px, 4.4vw, 56px);
+        border-top: 1px solid var(--line);
+        padding-top: 28px;
+      }
+      .sk-all > summary {
+        list-style: none;
+        cursor: pointer;
+        display: inline-flex;
+        align-items: center;
+        gap: 12px;
+        padding: 16px 28px;
+        border: 2px solid var(--edge);
+        font-weight: 700;
+        font-size: 18px;
+        color: var(--bone);
+        transition:
+          border-color 0.25s var(--ease),
+          color 0.25s var(--ease);
+      }
+      .sk-all > summary::-webkit-details-marker {
+        display: none;
+      }
+      .sk-all > summary::after {
+        content: "＋";
+        font-family: var(--f-mono);
+        color: var(--ember);
+      }
+      .sk-all[open] > summary::after {
+        content: "－";
+      }
+      .sk-all > summary:hover {
+        border-color: var(--ember);
+        color: var(--ember);
+      }
+      .sk-cards-dom {
+        margin-top: 36px;
+        font-family: var(--f-mono);
+        font-size: 17px;
+        letter-spacing: 0.12em;
+        color: var(--ember);
+        display: flex;
+        align-items: center;
+        gap: 12px;
+      }
+      .sk-cards-dom::after {
+        content: "";
+        flex: 1;
+        height: 1px;
+        background: var(--line);
+      }
+      .sk-cards {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 14px;
+        margin-top: 16px;
+      }
+      .sk-card {
+        position: relative;
+        background: var(--steel);
+        border: 1px solid var(--line);
+        padding: 22px 22px 24px;
+      }
+      .sk-card::before {
+        content: "";
+        position: absolute;
+        left: -1px;
+        right: -1px;
+        top: -1px;
+        height: 3px;
+        background: var(--lane);
+      }
+      .sk-card-lane {
+        font-family: var(--f-mono);
+        font-size: 17px;
+        color: var(--lane-tx);
+        letter-spacing: 0.06em;
+        line-height: 1.5;
+      }
+      .sk-card h4 {
+        font-weight: 700;
+        font-size: 20px;
+        line-height: 1.55;
+        color: var(--bone);
+        margin-top: 8px;
+      }
+      .sk-card .sk-what {
+        font-size: 17px;
+        line-height: 1.85;
+        color: var(--bone);
+        margin-top: 8px;
+        opacity: 0.92;
+      }
+      .sk-log {
+        margin-top: 12px;
+        padding-top: 12px;
+        border-top: 1px dashed var(--line);
+        font-size: 17px;
+        line-height: 1.85;
+        color: var(--ash);
+      }
+      .sk-log-lab {
+        display: block;
+        font-family: var(--f-mono);
+        font-size: 17px;
+        letter-spacing: 0.08em;
+        color: var(--ember);
+      }
+      .sk-tags {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 6px;
+        margin-top: 12px;
+      }
+      .sk-tags li {
+        font-family: var(--f-mono);
+        font-size: 17px;
+        line-height: 1.5;
+        color: var(--bone);
+        border: 1px solid var(--edge);
+        padding: 2px 10px;
+      }
+      .sk-sys {
+        margin-top: 10px;
+        font-family: var(--f-mono);
+        font-size: 17px;
+        line-height: 1.7;
+        color: var(--auto);
+      }
+
+      /* dialog */
+      .sk-dlg {
+        width: min(660px, calc(100% - 28px));
+        max-height: calc(100svh - 40px);
+        overflow: auto;
+        padding: 0;
+        background: var(--steel);
+        color: var(--bone);
+        border: 1px solid var(--edge);
+        box-shadow: 0 30px 80px rgba(0, 0, 0, 0.7);
+      }
+      .sk-dlg::backdrop {
+        background: rgba(8, 8, 10, 0.74);
+        -webkit-backdrop-filter: blur(4px);
+        backdrop-filter: blur(4px);
+      }
+      .sk-dlg-bar {
+        height: 5px;
+        background: var(--lane);
+      }
+      .sk-dlg-in {
+        position: relative;
+        padding: 30px clamp(22px, 4vw, 38px) 34px;
+      }
+      .sk-x {
+        position: absolute;
+        top: 14px;
+        right: 14px;
+        width: 46px;
+        height: 46px;
+        border: 1px solid var(--edge);
+        background: transparent;
+        color: var(--bone);
+        font-size: 22px;
+        line-height: 1;
+        cursor: pointer;
+      }
+      .sk-x:hover {
+        border-color: var(--ember);
+        color: var(--ember);
+      }
+      .sk-dlg-dom {
+        font-family: var(--f-mono);
+        font-size: 17px;
+        letter-spacing: 0.08em;
+        color: var(--ash);
+        padding-right: 56px;
+      }
+      .sk-dlg h3 {
+        font-family: var(--f-disp);
+        font-weight: 400;
+        font-size: clamp(26px, 3.6vw, 34px);
+        line-height: 1.4;
+        margin-top: 10px;
+        padding-right: 40px;
+      }
+      .sk-dlg-lane {
+        display: inline-block;
+        margin-top: 12px;
+        font-family: var(--f-mono);
+        font-size: 17px;
+        color: var(--lane-tx);
+        border: 1px solid var(--line);
+        padding: 2px 12px;
+      }
+      .sk-dlg .sk-what {
+        font-size: 18px;
+        line-height: 1.95;
+        margin-top: 16px;
+      }
+      .sk-dlg .sk-log {
+        font-size: 18px;
+      }
+      .sk-dlg-ps {
+        margin-top: 18px;
+        display: flex;
+        flex-wrap: wrap;
+        gap: 8px;
+        align-items: center;
+      }
+      .sk-dlg-ps > span {
+        font-family: var(--f-mono);
+        font-size: 17px;
+        color: var(--ash);
+        margin-right: 4px;
+      }
+      .sk-dlg-ps button {
+        font-size: 17px;
+        font-weight: 500;
+        color: var(--bone);
+        background: transparent;
+        border: 1px solid var(--edge);
+        padding: 6px 12px;
+        cursor: pointer;
+      }
+      .sk-dlg-ps button:hover {
+        border-color: var(--ember);
+        color: var(--ember);
+      }
+
+      @media (max-width: 1080px) {
+        .sk-flow {
+          grid-template-columns: repeat(2, 1fr);
+        }
+      }
+      @media (max-width: 900px) {
+        .sk-lanes {
+          grid-template-columns: 1fr;
+        }
+        .sk-head {
+          display: none;
+        }
+        .sk-row {
+          display: block;
+        }
+        .sk-cell {
+          border-left: 0;
+          border-top: 1px dashed var(--line);
+          padding: 14px 16px 16px;
+        }
+        .sk-cell-lab {
+          display: block;
+          width: 100%;
+          font-family: var(--f-mono);
+          font-size: 17px;
+          letter-spacing: 0.06em;
+          line-height: 1.5;
+        }
+        .sk-cell[data-lane="self"] .sk-cell-lab {
+          color: var(--self);
+        }
+        .sk-cell[data-lane="duo"] .sk-cell-lab {
+          color: #f3b48f;
+        }
+        .sk-cell[data-lane="auto"] .sk-cell-lab {
+          color: var(--auto);
+        }
+        .sk-cell.is-empty {
+          display: none;
+        }
+        .sk-cards {
+          grid-template-columns: 1fr;
+        }
+        .sk-search,
+        .sk-search input {
+          width: 100%;
+        }
+      }
+      @media (max-width: 660px) {
+        .sk-flow {
+          grid-template-columns: 1fr;
+        }
+        .sk-pbtn {
+          width: 100%;
+        }
+        .sk-reco .btn {
+          width: 100%;
+        }
+        .sk-chip {
+          padding: 7px 11px 7px 14px;
+        }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        .sk-chip,
+        .sk-pbtn,
+        .sk-tab {
+          transition: none !important;
+        }
+        .sk-chip:hover,
+        .sk-pbtn:hover {
+          transform: none;
+        }
+      }
     </style>
   </head>
   <body>
@@ -1566,6 +2405,7 @@
         <a class="brand" href="#hero">SUZUKI<span>.</span>AKIHIRO</a>
         <nav class="nav" aria-label="セクション">
           <a href="#big3">BIG3</a>
+          <a href="#skills">SKILL MAP</a>
           <a href="#story">STORY</a>
           <a href="#ai">AI経営</a>
           <a href="#services">SERVICES</a>
@@ -1590,13 +2430,26 @@
               フルマラソン71回。100kmウルトラ17回。創業19年。そしてAIで、自分を16.7人分にした。鍛え続ける経営者、鈴木章裕です。
             </p>
             <div class="hero-consult">
-              <p>商談後のメール、毎週の営業報告、提案書づくり。AIで時間を減らしたい仕事を一つお聞かせください。</p>
-              <a class="btn btn-fill"
-                 href="https://www.comix.co.jp/contact/"
-                 data-cta="hero_consult">
-                自社のAI活用を相談する<span class="arw" aria-hidden="true">→</span>
+              <p>
+                商談後のメール、毎週の営業報告、提案書づくり。AIで時間を減らしたい仕事を一つお聞かせください。
+              </p>
+              <a
+                class="btn btn-fill"
+                href="https://www.comix.co.jp/contact/"
+                data-cta="hero_consult"
+              >
+                自社のAI活用を相談する<span class="arw" aria-hidden="true"
+                  >→</span
+                >
               </a>
             </div>
+            <a class="hero-map" href="#skills"
+              ><span class="hero-map-tag">SKILL MAP</span
+              ><span
+                >25年の型を、人とAIに振り分けた<b data-sk-total>—</b
+                >のスキル</span
+              ><span class="arw" aria-hidden="true">↓</span></a
+            >
             <div class="namecard">
               <p class="name-ja">鈴木 章裕</p>
               <p class="name-en">
@@ -1621,31 +2474,31 @@
         <div class="ticker" aria-label="実測データ">
           <div class="ticker-track" aria-hidden="true">
             <span class="ticker-seg"
-              >UPDATED 2026.11 <em>▸</em> 生産能力 16.7人分
+              >UPDATED 2026.12 <em>▸</em> 生産能力 16.7人分
               <em>▸</em> 週25h→417時間分 <em>▸</em> 取引実績 1,863社
               <em>▸</em> フルマラソン完走 71回 <em>▸</em> 100km完走 17回
-              <em>▸</em> AIスキル 179 <em>▸</em> エージェント 33
+              <em>▸</em> 自作AIスキル 185 <em>▸</em> エージェント 34
               <em>▸</em> 生成成果物 4,668件/月
               <em>▸</em>&nbsp;&nbsp;&nbsp;</span
             >
             <span class="ticker-seg"
-              >UPDATED 2026.11 <em>▸</em> 生産能力 16.7人分
+              >UPDATED 2026.12 <em>▸</em> 生産能力 16.7人分
               <em>▸</em> 週25h→417時間分 <em>▸</em> 取引実績 1,863社
               <em>▸</em> フルマラソン完走 71回 <em>▸</em> 100km完走 17回
-              <em>▸</em> AIスキル 179 <em>▸</em> エージェント 33
+              <em>▸</em> 自作AIスキル 185 <em>▸</em> エージェント 34
               <em>▸</em> 生成成果物 4,668件/月
               <em>▸</em>&nbsp;&nbsp;&nbsp;</span
             >
           </div>
           <div class="ticker-static">
             <p>
-              UPDATED 2026.11 <em>▸</em> 生産能力 16.7人分
+              UPDATED 2026.12 <em>▸</em> 生産能力 16.7人分
               <em>▸</em> 週25h→417時間分 <em>▸</em> 取引実績 1,863社
               <em>▸</em>
             </p>
             <p>
               フルマラソン完走 71回 <em>▸</em> 100km完走 17回
-              <em>▸</em> AIスキル 179 <em>▸</em> エージェント 33
+              <em>▸</em> 自作AIスキル 185 <em>▸</em> エージェント 34
               <em>▸</em> 生成成果物 4,668件/月 <em>▸</em>
             </p>
           </div>
@@ -1693,6 +2546,175 @@
             <span class="rule" aria-hidden="true"></span>
           </div>
         </div>
+      </section>
+
+      <!-- ============ SKILL MAP ============ -->
+      <section class="section" id="skills">
+        <span class="wm" aria-hidden="true">技</span>
+        <div class="wrap">
+          <div class="reveal">
+            <p class="eyebrow">SKILL MAP — 自分を、AI化トリアージにかけた。</p>
+            <h2 class="h2">25年の型を、<br />人とAIに振り分けた。</h2>
+            <p class="lead sk-lead">
+              営業、ご縁づくり、経営判断、事業づくり、そしてAI。現場で身につけたスキルを、お客様の業務を仕分けるときと同じ物差しで、自分自身に当てはめました。<b>社長が握るもの</b>、<b>AIと組むもの</b>、<b>AIに渡したもの</b>。どれも「どこで使ったか」の記録つきです。
+            </p>
+          </div>
+
+          <div class="sk-lanes">
+            <div class="sk-lane reveal" data-lane="self">
+              <p class="sk-lane-tag">LANE 01 — SELF</p>
+              <h3>本人が握る</h3>
+              <p class="sk-lane-desc">
+                会う・決める・売る。顔と責任が要る仕事。
+              </p>
+              <p class="sk-lane-n">
+                <span class="num" data-count id="skNself">0</span
+                ><span class="unit">スキル</span>
+              </p>
+            </div>
+            <div class="sk-lane reveal" data-lane="duo">
+              <p class="sk-lane-tag">LANE 02 — SELF × AI</p>
+              <h3>本人×AI</h3>
+              <p class="sk-lane-desc">
+                判断は本人、手数はAI。仕上げは必ず人が見る。
+              </p>
+              <p class="sk-lane-n">
+                <span class="num" data-count id="skNduo">0</span
+                ><span class="unit">スキル</span>
+              </p>
+            </div>
+            <div class="sk-lane reveal" data-lane="auto">
+              <p class="sk-lane-tag">LANE 03 — AUTO</p>
+              <h3>AIに渡した</h3>
+              <p class="sk-lane-desc">型にして、仕組みが毎日・毎週回す。</p>
+              <p class="sk-lane-n">
+                <span class="num" data-count id="skNauto">0</span
+                ><span class="unit">スキル</span>
+              </p>
+            </div>
+          </div>
+          <p class="sk-total reveal" id="skTotal"></p>
+
+          <div class="sk-purpose reveal">
+            <p class="subhead">相談の目的から探す</p>
+            <p class="sk-hint">
+              目的を選ぶと、関係するスキルが点きます。ボタンの下の数字は、顧問の現場の議事録でそのテーマが出てきた件数です。
+            </p>
+            <div
+              class="sk-pbtns"
+              role="group"
+              aria-label="目的で絞り込む"
+              id="skPurposes"
+            ></div>
+            <div id="skRecos"></div>
+          </div>
+
+          <div class="sk-ctrl">
+            <div
+              class="sk-tabs"
+              role="group"
+              aria-label="領域で絞り込む"
+              id="skTabs"
+            ></div>
+            <label class="sk-search">
+              <span class="sr-only">スキルを言葉で探す</span>
+              <input
+                type="search"
+                id="skQ"
+                placeholder="言葉で探す（例: 会食、提案書）"
+                autocomplete="off"
+              />
+            </label>
+          </div>
+          <p class="sk-status" id="skStatus" aria-live="polite"></p>
+          <div class="sk-legend" aria-hidden="true">
+            <span><i class="lg-self"></i>本人が握る</span>
+            <span><i class="lg-duo"></i>本人×AI</span>
+            <span><i class="lg-auto"></i>AIに渡した</span>
+            <span><i class="lg-dot"></i>お客様にも提供しているスキル</span>
+          </div>
+
+          <div class="sk-map" id="skMap">
+            <div class="sk-head" aria-hidden="true">
+              <span>領域</span><span class="h-self">本人が握る</span
+              ><span class="h-duo">本人×AI</span
+              ><span class="h-auto">AIに渡した</span>
+            </div>
+          </div>
+          <p class="sk-empty" id="skEmpty" hidden>
+            この条件に合うスキルは、まだ記録にありません。言葉を変えるか、「すべて」に戻してください。
+          </p>
+
+          <p class="subhead reveal">一つの商談で、スキルはこうつながる</p>
+          <ol class="sk-flow reveal">
+            <li class="sk-step" data-lane="auto">
+              <p class="sk-step-when">01 — 前日</p>
+              <h4>調べて、用意する</h4>
+              <p>
+                AIが先方の会社を調べ、その会社専用の「ご支援一覧」ページを用意する。
+              </p>
+              <span class="sk-step-who">AIに渡した</span>
+            </li>
+            <li class="sk-step" data-lane="duo">
+              <p class="sk-step-when">02 — 面談</p>
+              <h4>その場で見せる</h4>
+              <p>商談中にAIを動かして実演。効果は時間とお金の数字で示す。</p>
+              <span class="sk-step-who">本人×AI</span>
+            </li>
+            <li class="sk-step" data-lane="self">
+              <p class="sk-step-when">03 — その場で</p>
+              <h4>決める</h4>
+              <p>価格と契約の形を決め、初回でキックオフの日まで合意する。</p>
+              <span class="sk-step-who">本人が握る</span>
+            </li>
+            <li class="sk-step" data-lane="duo">
+              <p class="sk-step-when">04 — 直後</p>
+              <h4>残して、送る</h4>
+              <p>
+                1行返すだけで記録が残る。議事録とフォロー文はAIが起案し、本人が確認して送る。
+              </p>
+              <span class="sk-step-who">本人×AI</span>
+            </li>
+            <li class="sk-step" data-lane="auto">
+              <p class="sk-step-when">05 — 翌週から</p>
+              <h4>育てる</h4>
+              <p>
+                勝ちパターン、追加提案の候補、連絡が途絶えた相手の検知が、自動で回る。
+              </p>
+              <span class="sk-step-who">AIに渡した</span>
+            </li>
+          </ol>
+
+          <details class="sk-all">
+            <summary>全スキルを、記録つきで読む</summary>
+            <div id="skCards"></div>
+          </details>
+
+          <p class="note reveal">
+            ※
+            スキルの数と担い手の分け方は、2026年12月7日時点の自己申告です。「LOG」の数字は、自社の議事録・提案の記録・作業ログ・自動実行の設定から集計しました。お客様の社名は伏せています。目的ボタンの件数は、顧問チーム全体の議事録（2025年7月〜2026年12月）の要約に、そのテーマの言葉が出てきた件数で、1件の議事録が複数のテーマに数えられることがあります。成果を保証するものではありません。
+          </p>
+        </div>
+
+        <dialog class="sk-dlg" id="skDlg" aria-labelledby="skDlgTitle">
+          <div class="sk-dlg-bar"></div>
+          <div class="sk-dlg-in">
+            <button type="button" class="sk-x" id="skDlgX" aria-label="閉じる">
+              ×
+            </button>
+            <p class="sk-dlg-dom" id="skDlgDom"></p>
+            <h3 id="skDlgTitle"></h3>
+            <p class="sk-dlg-lane" id="skDlgLane"></p>
+            <p class="sk-what" id="skDlgWhat"></p>
+            <p class="sk-log">
+              <span class="sk-log-lab">LOG — どこで使ったか</span
+              ><span id="skDlgLog"></span>
+            </p>
+            <ul class="sk-tags" id="skDlgTags"></ul>
+            <p class="sk-sys" id="skDlgSys"></p>
+            <div class="sk-dlg-ps" id="skDlgPs"></div>
+          </div>
+        </dialog>
       </section>
 
       <!-- ============ STORY ============ -->
@@ -1746,6 +2768,12 @@
                 <span class="tl-year">2025<span class="dash">–</span></span>
                 <p class="tl-body">
                   AI一点集中を宣言。「AIエージェント元年」を経営で実証する。
+                </p>
+              </li>
+              <li>
+                <span class="tl-year">2026</span>
+                <p class="tl-body">
+                  経営ダッシュボードを自作し、商談の前後をAIでつなぐ。自分の声までAIに登録。実働25時間で417時間分の仕事をする体制に。
                 </p>
               </li>
             </ol>
@@ -1810,24 +2838,24 @@
 
           <div class="grid4">
             <div class="stat reveal">
-              <span class="mlabel">スキル</span>
-              <p class="stat-val"><span class="num" data-count>179</span></p>
+              <span class="mlabel">AIスキル</span>
+              <p class="stat-val"><span class="num" data-count>185</span></p>
             </div>
             <div class="stat reveal">
               <span class="mlabel">エージェント</span>
-              <p class="stat-val"><span class="num" data-count>33</span></p>
+              <p class="stat-val"><span class="num" data-count>34</span></p>
             </div>
             <div class="stat reveal">
               <span class="mlabel">自動実行</span>
               <p class="stat-val">
-                <span class="num" data-count>21</span
+                <span class="num" data-count>29</span
                 ><span class="unit">本</span>
               </p>
             </div>
             <div class="stat reveal">
               <span class="mlabel">外部連携</span>
               <p class="stat-val">
-                <span class="num" data-count>9</span
+                <span class="num" data-count>15</span
                 ><span class="unit">系統</span>
               </p>
             </div>
@@ -1915,7 +2943,7 @@
               社長ひとりで、粗利6億。人を増やす前に、社長の可処分時間を増やす。
             </p>
             <p class="note">
-              ※「16.7人分」は2026年10月の1週間実測（10月20日〜27日）を人手作業時間に換算した自社基準のスナップショットです。スキル・エージェント・自動実行の数は2026年11月時点。成果を保証するものではありません。
+              ※「16.7人分」は2026年10月の1週間実測（10月20日〜27日）を人手作業時間に換算した自社基準のスナップショットです。スキル・エージェント・自動実行・外部連携の数は2026年12月7日時点（自動実行はPC上19本の実測＋クラウドの定期実行10本）。成果を保証するものではありません。
             </p>
           </div>
 
@@ -2370,6 +3398,1244 @@
     <!-- /.page -->
 
     <script>
+      /* SKILL MAP: 本体スクリプト（reveal・カウントアップ）と UTM 引継ぎより前に同期で描画する */
+      (function () {
+        var LANES = {
+          self: { name: "本人が握る", tag: "SELF" },
+          duo: { name: "本人×AI", tag: "SELF × AI" },
+          auto: { name: "AIに渡した", tag: "AUTO" },
+        };
+        var DOMAINS = [
+          {
+            id: "sales",
+            name: "営業・クロージング",
+            c: "選ばれ、決めてもらう",
+          },
+          { id: "goen", name: "ご縁・場づくり", c: "ご縁を、テーブルでつなぐ" },
+          { id: "mgmt", name: "経営判断", c: "決めて、責任を持つ" },
+          { id: "biz", name: "事業づくり", c: "売れる形に、束ねる" },
+          { id: "prop", name: "提案・診断", c: "1社ごとの答えを、すぐ出す" },
+          { id: "aiops", name: "AI経営の仕組み", c: "社長を、16.7人分にする" },
+          {
+            id: "media",
+            name: "発信・クリエイティブ",
+            c: "届けて、問い合わせにする",
+          },
+          { id: "teach", name: "教える・伴走", c: "できるまで、隣で走る" },
+          { id: "iron", name: "鍛錬・継続", c: "やり切る体を、毎朝つくる" },
+        ];
+        var PURPOSES = [
+          {
+            id: "time",
+            label: "社長の時間をつくりたい",
+            sub: "議事録で言及 450件",
+            svc: "経営者向け生成AI活用顧問",
+            tx: "社長と1対1で、手放す仕事を一緒に決めて仕組みにします。CEOとCIOの2人で伴走します。",
+            cta: "AI活用を相談する",
+            href: "https://www.comix.co.jp/contact/",
+          },
+          {
+            id: "ai",
+            label: "社内にAIを根づかせたい",
+            sub: "議事録で言及 593件",
+            svc: "生成AI活用支援／コミクスアカデミー",
+            tx: "業務の棚卸しから、社員が自分で使える状態まで。まずは2分の無料診断から。",
+            cta: "無料診断アンケート（2分）",
+            href: "https://www.comix.co.jp/academy_cp/form/",
+          },
+          {
+            id: "sales",
+            label: "営業と受注を強くしたい",
+            sub: "議事録で言及 84件",
+            svc: "営業顧問／bondプレミアム",
+            tx: "決裁者との接点づくりから、初回で決める商談の型まで。",
+            cta: "30分オンラインMTGを予約",
+            href: "https://comix.eeasy.jp/suzuki/online",
+          },
+          {
+            id: "net",
+            label: "決裁者とつながりたい",
+            sub: "経営者会食 月10回ペース",
+            svc: "鈴木顧問light／AI経営者クラブβ",
+            tx: "経営者限定の会食と、いつでも経営の相談ができる関係を。",
+            cta: "30分オンラインMTGを予約",
+            href: "https://comix.eeasy.jp/suzuki/online",
+          },
+          {
+            id: "media",
+            label: "発信と集客を仕組みにしたい",
+            sub: "議事録で言及 133件",
+            svc: "発信の仕組みづくり（note・プレスリリース・AI検索対策）",
+            tx: "自社で毎日回している手順を、そのままお渡しします。",
+            cta: "AI活用を相談する",
+            href: "https://www.comix.co.jp/contact/",
+          },
+          {
+            id: "dash",
+            label: "経営の数字を1画面で見たい",
+            sub: "議事録で言及 78件",
+            svc: "AI経営コックピット構築",
+            tx: "受信箱・商談・提案・数字を1画面に。自社で使っている形をもとに、御社用に作ります。",
+            cta: "生成AI活用ロードマップを見る",
+            href: "https://suzuki-commits.github.io/comix-ceo-ai-homepage-20261008/",
+          },
+        ];
+        var J = "実務",
+          M = "実測",
+          S = "仕組み化",
+          C = "お客様に提供";
+        /* [id, 領域, 担い手, 名前, 何ができるか, LOG(どこで使ったか), 経験の種類, 目的, 仕組み] */
+        var RAW = [
+          [
+            "s01",
+            "sales",
+            "self",
+            "初回で決めるクロージング",
+            "初回面談の場で、契約の形と開始日まで決めきる。",
+            "2026年1〜10月の受注のうち4社に3社は、初回面談の次の予定がそのまま契約のキックオフだった（自社の商談記録を集計）。",
+            [J, M],
+            ["sales"],
+          ],
+          [
+            "s02",
+            "sales",
+            "self",
+            "高単価の最終交渉",
+            "粗利が最も動く場面に社長が出て、価格と期間を合意する。",
+            "新卒で入った広告代理店で5年間トップ営業。同期30名のうち、1年後に残ったのは数名という環境だった。",
+            [J],
+            ["sales"],
+          ],
+          [
+            "s03",
+            "sales",
+            "self",
+            "現地に張りつく営業",
+            "取ると決めた契約は、相手の国まで行って取る。",
+            "新卒時代、タイに1か月滞在して契約を獲得した。",
+            [J],
+            ["sales"],
+          ],
+          [
+            "s04",
+            "sales",
+            "self",
+            "紹介からの初回受注",
+            "紹介でお会いした経営者と、初回から有料の顧問契約に進む。",
+            "個人の議事録に、紹介経由の初回面談から6〜12か月の顧問契約に至った記録が7件。",
+            [J],
+            ["sales", "net"],
+          ],
+          [
+            "s05",
+            "sales",
+            "self",
+            "契約の形を組み替える",
+            "試用期間・段階的な料金・一括払いなど、相手の事情に合わせて契約を組み立てる。",
+            "議事録に、6か月の試用、月額を段階的に下げる形、一括払いなど複数の型の記録がある。",
+            [J],
+            ["sales"],
+          ],
+          [
+            "s06",
+            "sales",
+            "self",
+            "数字から入る話し方",
+            "開始30秒〜1分で数字の話に入り、結論から話す。",
+            "Zoom録画の文字起こし448本を分析して確かめた、自分の話し方の型。",
+            [J, M],
+            ["sales"],
+          ],
+          [
+            "s07",
+            "sales",
+            "duo",
+            "その場で実演する商談",
+            "商談中にAIを動かし、相手の資料やサイト診断をその場で作って見せる。",
+            "個人の議事録で約25件、SaaS企業との商談記録で8件。「見せましょうか？」の一言は、録画した53商談で137回出てくる。",
+            [J, M, C],
+            ["sales", "ai"],
+          ],
+          [
+            "s08",
+            "sales",
+            "duo",
+            "効果を数字で示す",
+            "投資額と削減できる時間をその場で試算し、元が取れる時期を示す。",
+            "上場IT企業との面談などで、年間の投資額に対する削減額を試算して提示した（2026年1月）。",
+            [J],
+            ["sales", "time"],
+          ],
+          [
+            "s09",
+            "sales",
+            "duo",
+            "面談直後の1行記録",
+            "平日の決まった時刻にAIから記録の催促が届き、1行返すだけで面談記録が残る。",
+            "2026年9月から運用。記録はそのまま議事録と次の一手に使われる。",
+            [S],
+            ["sales", "time"],
+          ],
+          [
+            "s10",
+            "sales",
+            "auto",
+            "商談前の企業リサーチ",
+            "商談前5分の軽量版と、4つの観点で深掘りする版をAIが用意する。",
+            "初回面談の前の定番手順として運用している。",
+            [S],
+            ["sales"],
+            "企業リサーチ（軽量版・深掘り版）",
+          ],
+          [
+            "s11",
+            "sales",
+            "auto",
+            "初回商談チェックの自動集計",
+            "初回商談の18項目をZoomの記録から自動で転記し、10件ごとに分析を出す。",
+            "2026年11月16日から、平日に1日4回の自動実行。",
+            [S, M],
+            ["sales"],
+            "初回商談チェックリスト",
+          ],
+          [
+            "s12",
+            "sales",
+            "auto",
+            "勝ちパターンの抽出",
+            "議事録から、勝ちにつながる兆し・解約の予兆・よくある質問を毎週拾う。",
+            "毎週月曜の自動実行。受注までの日数（中央値24日）など、営業の型を数字で更新し続けている。",
+            [S, M],
+            ["sales"],
+            "勝ちパターン分析",
+          ],
+          [
+            "s13",
+            "sales",
+            "auto",
+            "途絶えた相手の検知",
+            "最後に連絡した日を集計し、間が空いた相手へのフォロー文を下書きする。",
+            "毎月15日の自動実行。",
+            [S],
+            ["sales"],
+            "顧客の休眠検知",
+          ],
+
+          [
+            "g01",
+            "goen",
+            "self",
+            "経営者会食の主催",
+            "決裁者どうしが本音で話せる席を設計し、自分で場を回す。",
+            "経営者限定の会食を月10回ペースで開催（1回10〜15名）。約30名の回もある。",
+            [J],
+            ["net"],
+          ],
+          [
+            "g02",
+            "goen",
+            "self",
+            "決裁者マッチング",
+            "会食や交流会でつながった決裁者どうしを、事業の目的に沿って紹介する。",
+            "営業支援サービス「bondプレミアム」導入130社（2026年10月末現在）。",
+            [J, C],
+            ["net", "sales"],
+          ],
+          [
+            "g03",
+            "goen",
+            "self",
+            "相互紹介の設計",
+            "双方に得がある紹介の形を設計し、取引の入口にする。",
+            "会員基盤を持つ企業などと相互紹介を組んだ記録が、議事録に6件。",
+            [J],
+            ["net"],
+          ],
+          [
+            "g04",
+            "goen",
+            "self",
+            "大型展示会のプロデュース",
+            "テーマを決め、出展社と来場者を集め、当日を運営する。",
+            "ものすごいベンチャー展は動員21,139人。地方創生サミット、ものすごいHR展、AI & ChatGPT展も主催。",
+            [J],
+            ["net"],
+          ],
+          [
+            "g05",
+            "goen",
+            "self",
+            "時流をイベントにする",
+            "時代の変わり目にテーマを立て、人が集まる場にする。",
+            "地方創生サミット／ものすごいHR展／AI & ChatGPT展を主催。",
+            [J],
+            ["net", "media"],
+          ],
+          [
+            "g06",
+            "goen",
+            "self",
+            "先に渡す関係づくり",
+            "初対面の相手に、プロンプトや資料を先に無料で渡して関係を始める。",
+            "初回面談で資料を先に渡した記録が、議事録に約5件。Facebookの投稿から始まった商談もある。",
+            [J],
+            ["net"],
+          ],
+          [
+            "g07",
+            "goen",
+            "duo",
+            "招待制コミュニティの運営",
+            "経営者だけが学び合う場を、招待制で運営する。",
+            "AI経営者クラブβ（完全招待制）。",
+            [J, C],
+            ["net", "ai"],
+          ],
+
+          [
+            "m01",
+            "mgmt",
+            "self",
+            "価格・採用・撤退の決断",
+            "AIが集めた材料を見て、最後は社長が決めて責任を持つ。",
+            "新しい事業は、撤退の基準を先に決めてから始める。2026年9月に始めた事業も「6か月で受注6件未満なら縮小」と決めている。",
+            [J],
+            ["time"],
+          ],
+          [
+            "m02",
+            "mgmt",
+            "self",
+            "どん底からの立て直し",
+            "隠さず全部を開示して、組織の信頼を取り戻す。",
+            "2012〜2013年、幹部の離反と新規事業の失敗。「透明性」を選んでV字回復した。",
+            [J],
+            [],
+          ],
+          [
+            "m03",
+            "mgmt",
+            "self",
+            "急成長ベンチャーの経営",
+            "小さな会社を、100名規模の組織に育てる。",
+            "社員2名のアイブリッジに2000年に参画し、2005年に代表取締役。社員110名・年商30億円へ。",
+            [J],
+            [],
+          ],
+          [
+            "m04",
+            "mgmt",
+            "self",
+            "事業を手放す判断",
+            "選択と集中のために、育てた事業を譲渡する。",
+            "事業譲渡は累計4億4,000万円。",
+            [J],
+            [],
+          ],
+          [
+            "m05",
+            "mgmt",
+            "self",
+            "組織の形を作り変える",
+            "人を抱える組織から、外部と組む少数精鋭の組織へ変える。",
+            "従業員70名の「実行部隊」から、少数精鋭の「エコシステム型」へ転換した。",
+            [J],
+            [],
+          ],
+          [
+            "m06",
+            "mgmt",
+            "self",
+            "連続創業",
+            "事業をつくり、育て、手放すサイクルを回す。",
+            "7社を創業し、4社をEXIT。",
+            [J],
+            [],
+          ],
+          [
+            "m07",
+            "mgmt",
+            "duo",
+            "決断を週1回にまとめる",
+            "確認事項を「すぐ決める」「週にまとめて決める」「既定に任せる」に分け、決断の疲れを防ぐ。",
+            "2026年8月から運用。保留はAIが台帳に積み、週1回15分でまとめて決める。",
+            [S],
+            ["time"],
+          ],
+          [
+            "m08",
+            "mgmt",
+            "duo",
+            "完成の基準を決める",
+            "「実際に1回動いた」「別の方法で確かめた」「最後まで終わった」の3つがそろうまで、完成と呼ばない。",
+            "2026年7月に決め、AIに任せた仕事にも同じ基準を当てている。",
+            [S],
+            ["ai"],
+          ],
+          [
+            "m09",
+            "mgmt",
+            "auto",
+            "逆P/Lの経営コックピット",
+            "商談・受注・解約から、どの仕組みが利益を生んだかを毎週さかのぼって見る。",
+            "週1回、自動で更新される。",
+            [S],
+            ["dash", "time"],
+            "経営コックピット（週次）",
+          ],
+
+          [
+            "b01",
+            "biz",
+            "self",
+            "営業支援の事業化",
+            "決裁者への接点づくりを、月額のサービスにする。",
+            "営業顧問 累計68社（2026年10月末現在）。",
+            [J, C],
+            ["sales"],
+          ],
+          [
+            "b02",
+            "biz",
+            "self",
+            "SaaS事業者のかかりつけ医",
+            "SaaS事業者の売上拡大を、販路と営業の両面から支える。",
+            "取引のあったSaaS事業者は1,425社（2025年11月末時点）。",
+            [J, C],
+            ["sales"],
+          ],
+          [
+            "b03",
+            "biz",
+            "duo",
+            "トップ営業を育てる仕組み",
+            "LINEで質問するだけで、トップ営業の考え方を学べるようにする。",
+            "トップ営業なれるくん 導入108社（2026年10月末現在）。",
+            [J, C],
+            ["sales"],
+          ],
+          [
+            "b04",
+            "biz",
+            "duo",
+            "プロ人材の組み合わせ",
+            "プロ人材のデータベースから、課題に合う人を組み合わせる。",
+            "デジパラ（プロ人材15万人）提供中558社（2026年10月末現在）。",
+            [J, C],
+            [],
+          ],
+          [
+            "b05",
+            "biz",
+            "duo",
+            "商品ラインの設計",
+            "顧問・短期集中・ダッシュボード構築を、ひとつの商品ラインに束ねる。",
+            "2026年9月に「AI経営コックピット構築」を事業の第2の柱として正式に決めた。",
+            [J],
+            ["dash"],
+          ],
+
+          [
+            "p01",
+            "prop",
+            "duo",
+            "初回面談前のご支援一覧",
+            "事前アンケートと先方のサイトから、その会社専用の「ご支援一覧」ページを作る。",
+            "2026年11〜12月に20社以上で作成。",
+            [S, C],
+            ["sales", "ai"],
+            "ご支援一覧ページ",
+          ],
+          [
+            "p02",
+            "prop",
+            "duo",
+            "株主総会レベルの提案書",
+            "目的別の型で提案書を作り、全ページを画像にして崩れを確かめてから出す。",
+            "提案書・提案ページの記録は480件（2026年7月8日〜12月7日）。",
+            [S, M, C],
+            ["sales"],
+          ],
+          [
+            "p03",
+            "prop",
+            "duo",
+            "面談後の追加提案",
+            "議事録と自社メニューから「次にできること」を1ページにまとめる。",
+            "面談の翌日に追加提案を出す運用。薬局の相談販売の半自動化などを提案した。",
+            [C],
+            ["sales"],
+          ],
+          [
+            "p04",
+            "prop",
+            "duo",
+            "顧問の提供内容の見える化",
+            "契約後の流れと12か月の実施内容を1ページにし、ご案内文まで用意する。",
+            "2026年12月に仕組み化。",
+            [S, C],
+            ["time"],
+          ],
+          [
+            "p05",
+            "prop",
+            "duo",
+            "競合を調べたサイト刷新案",
+            "競合サイトを調べ、刷新案を画面の画像で示す。",
+            "2026年11月下旬〜12月上旬に約10件（士業・食品・不動産・金融など）。",
+            [J, C],
+            ["media"],
+          ],
+          [
+            "p06",
+            "prop",
+            "duo",
+            "AI導入前のつまずき診断",
+            "導入する前に、つまずきやすい点を洗い出す。",
+            "全社の導入前はこの診断、単一の業務なら下のAI化トリアージ、と使い分けている。",
+            [C],
+            ["ai"],
+          ],
+          [
+            "p07",
+            "prop",
+            "auto",
+            "AI化トリアージ",
+            "会社のURLから業務を「AI化・人間専任・協働」に仕分け、売上への効きと難しさで並べる。",
+            "自作のWebツールにした。会議用の資料づくりで過去30日に45回実行（2026年11月）。このスキルマップも同じ物差しで作った。",
+            [S, M, C],
+            ["time", "ai"],
+            "AI化トリアージ（自作Webツール）",
+          ],
+          [
+            "p08",
+            "prop",
+            "auto",
+            "出典つき提案書",
+            "URLだけから、数字の出典を明記した提案書10枚を自動で作る。",
+            "自社のダッシュボードのボタン1つで実行できる。",
+            [S],
+            ["sales"],
+            "根拠つき提案書工房",
+          ],
+          [
+            "p09",
+            "prop",
+            "auto",
+            "AI検索への対応診断",
+            "ChatGPTなどのAI検索に選ばれやすいサイトかを診断し、点数をつける。",
+            "自作の診断アプリ。223件の自動テストで品質を保っている。",
+            [S, C],
+            ["media"],
+            "LLMO診断アプリ（自作）",
+          ],
+
+          [
+            "a01",
+            "aiops",
+            "duo",
+            "自分が何人分かを測る",
+            "AIが代わりにした仕事を人手の時間に換算し、何人分になったかを測る。",
+            "2026年10月の1週間、実働25時間に対して人手換算416.8時間＝16.7人分。",
+            [M],
+            ["time"],
+          ],
+          [
+            "a02",
+            "aiops",
+            "duo",
+            "AI運用基盤の設計",
+            "仕事の手順をAIのスキルにし、役割ごとのエージェントに振り分ける。",
+            "スキル185・エージェント34（2026年12月7日実測）。",
+            [S, M],
+            ["time", "ai"],
+          ],
+          [
+            "a03",
+            "aiops",
+            "duo",
+            "自作の経営ダッシュボード",
+            "受信箱、商談から提案書、分析、売上の見込みを1画面にまとめる。",
+            "2026年7月に自作。55種類の仕事をボタン1つで動かせる。",
+            [S],
+            ["dash", "time"],
+            "経営ダッシュボード（自作）",
+          ],
+          [
+            "a04",
+            "aiops",
+            "duo",
+            "2つのAIの使い分け",
+            "Claude CodeとCodexを、得意な仕事で使い分ける。",
+            "Codexの作業記録は815件（2026年12月7日時点）。図解記事やサイト刷新案はCodex、日々の運用の中心はClaude Code。",
+            [J, M],
+            ["ai"],
+          ],
+          [
+            "a05",
+            "aiops",
+            "duo",
+            "AIモデルの役割分担",
+            "判断・切り札・作業・軽作業の4役でAIモデルを使い分け、品質とコストを両立する。",
+            "2026年9月に今の体制に切り替え、使い方を月ごとに点検している。",
+            [S],
+            ["ai"],
+          ],
+          [
+            "a06",
+            "aiops",
+            "duo",
+            "議事録からフォローまで",
+            "Zoomの文字起こしから議事録とフォロー文を起案し、本人が確認してから送る。",
+            "議事録の自動化で月36時間を削減。自社の事例として顧問先にも手順ごと渡している。",
+            [S, C],
+            ["time", "ai"],
+          ],
+          [
+            "a07",
+            "aiops",
+            "auto",
+            "自動実行と自動復旧",
+            "決まった時刻に仕事を回し、止まったら自動で起こし直す。",
+            "PC上の自動実行19本（2026年12月7日実測）と、クラウドの定期実行10本（2026年11月28日確認）。",
+            [S, M],
+            ["time"],
+          ],
+          [
+            "a08",
+            "aiops",
+            "auto",
+            "朝の司令書",
+            "平日の朝、今日やること・決めることをAIが1枚にまとめる。",
+            "平日7時40分に自動で作成される。",
+            [S],
+            ["time"],
+          ],
+          [
+            "a09",
+            "aiops",
+            "auto",
+            "受信箱の横断チェック",
+            "Chatwork・Gmail・Slackの返信漏れを拾い、返信案を用意する。送るのは本人。",
+            "毎朝9時と夜19時に自動実行。",
+            [S],
+            ["time"],
+          ],
+          [
+            "a10",
+            "aiops",
+            "auto",
+            "外部サービスとの連携",
+            "仕事で使うサービスをAIからつなぎ、手で転記しない。",
+            "15系統と連携（2026年12月7日時点）: Notion・Chatwork・Gmail・Googleカレンダー・Googleドライブ・Zoom・Slack・Canva・GitHub・note・X・Gemini・LINE・Obsidian・Google Apps Script。",
+            [S],
+            ["dash"],
+          ],
+          [
+            "a11",
+            "aiops",
+            "auto",
+            "1日の記録の自動化",
+            "PCでの作業の履歴を、毎晩デイリーノートに書き出す。",
+            "毎日23時30分に自動実行。",
+            [S],
+            [],
+          ],
+
+          [
+            "c01",
+            "media",
+            "duo",
+            "note記事の量産",
+            "テーマ1行から約1万字の下書きを作り、図・タグ・目次まで整える。公開は本人が確認してから。",
+            "公開記事は465本（2026年12月6日時点）。2026年8〜9月は2か月で215本。",
+            [S, M],
+            ["media"],
+          ],
+          [
+            "c02",
+            "media",
+            "duo",
+            "図解とアイキャッチ",
+            "記事の要点を図解にし、記事のURL入りのバナーを作る。",
+            "2026年11月中旬からの3週間で、図解記事を約20本。",
+            [J],
+            ["media"],
+          ],
+          [
+            "c03",
+            "media",
+            "duo",
+            "自分の声のAI",
+            "自分の声をAIに登録し、原稿を本人の声で読み上げる。",
+            "2026年11月に登録。YouTubeの冒頭と締めの音声に使っている。",
+            [S],
+            ["media"],
+          ],
+          [
+            "c04",
+            "media",
+            "duo",
+            "解説動画の自動制作",
+            "写真と原稿から、ナレーション付きの解説動画を作る。",
+            "2分57秒の自己紹介動画を2026年9月に制作。音量まで計測して仕上げた。",
+            [M],
+            ["media"],
+          ],
+          [
+            "c05",
+            "media",
+            "self",
+            "Facebookでの発信",
+            "DXとAIの実践を、毎回400〜700字で発信する。",
+            "フォロワー約9,400人。",
+            [J],
+            ["media", "net"],
+          ],
+          [
+            "c06",
+            "media",
+            "self",
+            "メディア出演・登壇",
+            "経営とAIの実践を、自分の言葉で話す。",
+            "SAMURAI CEO掲載、YouTube番組『Cat'AI』出演、新R25ほか。",
+            [J],
+            ["media"],
+          ],
+          [
+            "c07",
+            "media",
+            "auto",
+            "プレスリリースの半自動化",
+            "キーワードから約5,000字のプレスリリースをまとめて作り、社内の担当者へ自動で回す。",
+            "2026年7月に仕組み化。2週間に1回、20本単位で回している。",
+            [S],
+            ["media"],
+            "プレスリリース量産ツール（自作）",
+          ],
+          [
+            "c08",
+            "media",
+            "auto",
+            "AIらしさを消す推敲",
+            "AIが書いた文章から、AIらしい言い回しを取り除く。",
+            "記事・提案書・メールの最後の工程で使っている。",
+            [S],
+            ["media"],
+          ],
+
+          [
+            "t01",
+            "teach",
+            "self",
+            "経営者マンツーマン伴走",
+            "経営者と1対1で、ツール選びから実務への定着まで伴走する（CEOとCIOの2人体制）。",
+            "経営者向け生成AI活用顧問 導入88名。",
+            [J, C],
+            ["time", "ai"],
+          ],
+          [
+            "t02",
+            "teach",
+            "self",
+            "大学で教える",
+            "経営とITの実践を、学生に教える。",
+            "情報経営イノベーション専門職大学（iU）客員教授。",
+            [J],
+            [],
+          ],
+          [
+            "t03",
+            "teach",
+            "duo",
+            "業務へのAI定着支援",
+            "業務を棚卸しし、できるところから自動化して社内に根づかせる。",
+            "生成AI活用支援 支援実績304社（2026年10月31日現在）。",
+            [J, C],
+            ["ai"],
+          ],
+          [
+            "t04",
+            "teach",
+            "duo",
+            "自社専用カリキュラム",
+            "1,100以上の講座から、職種と役割に合わせて自社専用の学習計画を組む。",
+            "コミクスアカデミー（生成AI・マーケティング・DX、16職種の役割別）。",
+            [C],
+            ["ai"],
+          ],
+          [
+            "t05",
+            "teach",
+            "duo",
+            "研修教材づくり",
+            "1テーマ10枚の画像教材や、研修用のWebページを作る。",
+            "2026年12月に研修用ページを公開。",
+            [C],
+            ["ai"],
+          ],
+          [
+            "t06",
+            "teach",
+            "duo",
+            "自社の仕組みをそのまま渡す",
+            "自社で動かした仕組みを、手順ごと顧問先に渡す。",
+            "議事録の自動化、請求データの作成、記事とプレスリリースの半自動化などを、顧問の定例で渡してきた。",
+            [C],
+            ["ai", "time"],
+          ],
+          [
+            "t07",
+            "teach",
+            "duo",
+            "相談の傾向から先回りする",
+            "議事録から経営者に多い悩みを集計し、次の打ち手を先に用意する。",
+            "顧問チームの議事録943件（2025年7月〜2026年12月）を集計。上位はClaudeの使いこなし、業務の自動化、資料作成。",
+            [M, S],
+            ["ai"],
+          ],
+
+          [
+            "i01",
+            "iron",
+            "self",
+            "フルマラソンを走りきる",
+            "42.195kmを、ペースを崩さず走りきる。",
+            "この8年でフルマラソン71回完走。",
+            [J],
+            [],
+          ],
+          [
+            "i02",
+            "iron",
+            "self",
+            "100kmを止まらず進む",
+            "限界の手前でペースを配分し、最後まで止まらない。",
+            "100kmウルトラマラソン17回完走。",
+            [J],
+            [],
+          ],
+          [
+            "i03",
+            "iron",
+            "self",
+            "毎朝のバーベル",
+            "スクワット・ベンチプレス・デッドリフト。裏切らない努力を毎朝確かめる。",
+            "仕事の前のトレーニングが毎朝の日課。",
+            [J],
+            [],
+          ],
+          [
+            "i04",
+            "iron",
+            "self",
+            "働き抜く体力",
+            "勝負どころで、長い時間を走りきる。",
+            "アイブリッジ時代は、朝8時から深夜2時まで働き抜いた。",
+            [J],
+            [],
+          ],
+          [
+            "i05",
+            "iron",
+            "self",
+            "まず自分で乗る",
+            "新しいものは、人に勧める前に自分で使い倒す。",
+            "電動バイクも、AIも。2025年に「AI一点集中」を宣言し、自社で先に実証してからお客様に渡している。",
+            [J],
+            ["ai"],
+          ],
+          [
+            "i06",
+            "iron",
+            "duo",
+            "継続を仕組みにする",
+            "続けたいことは、意志ではなく仕組みに乗せる。",
+            "毎日・毎週・毎月の仕事を自動実行に載せ、記録はAIが集める。",
+            [S],
+            ["time"],
+          ],
+        ];
+
+        var SKILLS = RAW.map(function (r) {
+          return {
+            id: r[0],
+            d: r[1],
+            lane: r[2],
+            name: r[3],
+            what: r[4],
+            log: r[5],
+            ev: r[6],
+            p: r[7],
+            sys: r[8] || "",
+          };
+        });
+        var byId = {},
+          domById = {},
+          pById = {};
+        SKILLS.forEach(function (s) {
+          byId[s.id] = s;
+        });
+        DOMAINS.forEach(function (d) {
+          domById[d.id] = d;
+        });
+        PURPOSES.forEach(function (p) {
+          pById[p.id] = p;
+        });
+
+        function esc(s) {
+          return String(s).replace(/[&<>"']/g, function (c) {
+            return {
+              "&": "&amp;",
+              "<": "&lt;",
+              ">": "&gt;",
+              '"': "&quot;",
+              "'": "&#39;",
+            }[c];
+          });
+        }
+        function $(id) {
+          return document.getElementById(id);
+        }
+        function isCust(s) {
+          return s.ev.indexOf(C) > -1;
+        }
+
+        /* counts */
+        var cnt = { self: 0, duo: 0, auto: 0 },
+          nSys = 0,
+          nCust = 0;
+        SKILLS.forEach(function (s) {
+          cnt[s.lane]++;
+          if (s.ev.indexOf(S) > -1) nSys++;
+          if (isCust(s)) nCust++;
+        });
+        $("skNself").textContent = cnt.self;
+        $("skNduo").textContent = cnt.duo;
+        $("skNauto").textContent = cnt.auto;
+        $("skTotal").innerHTML =
+          "<b>" +
+          DOMAINS.length +
+          "</b> 領域・<b>" +
+          SKILLS.length +
+          "</b> スキル。うち <b>" +
+          nSys +
+          "</b> 件は手順を仕組みに落とし込み済み、<b>" +
+          nCust +
+          "</b> 件はお客様にも提供しています。";
+        var totals = document.querySelectorAll("[data-sk-total]");
+        for (var t = 0; t < totals.length; t++)
+          totals[t].textContent = SKILLS.length;
+
+        /* purpose buttons + reco boxes（UTM 引継ぎより前に描画する） */
+        var pHtml = "",
+          rHtml = "";
+        PURPOSES.forEach(function (p) {
+          pHtml +=
+            '<button type="button" class="sk-pbtn" aria-pressed="false" data-p="' +
+            p.id +
+            '">' +
+            esc(p.label) +
+            "<small>" +
+            esc(p.sub) +
+            "</small></button>";
+          rHtml +=
+            '<div class="sk-reco" data-reco="' +
+            p.id +
+            '" hidden><p class="sk-reco-tx"><b>' +
+            esc(p.svc) +
+            "</b>" +
+            esc(p.tx) +
+            '</p><a class="btn btn-line" href="' +
+            esc(p.href) +
+            '" target="_blank" rel="noopener noreferrer" data-cta="skills_' +
+            p.id +
+            '">' +
+            esc(p.cta) +
+            '<span class="arw" aria-hidden="true">▸</span></a></div>';
+        });
+        $("skPurposes").innerHTML = pHtml;
+        $("skRecos").innerHTML = rHtml;
+
+        /* domain tabs */
+        var tHtml =
+          '<button type="button" class="sk-tab" aria-pressed="true" data-d="all">すべて</button>';
+        DOMAINS.forEach(function (d) {
+          tHtml +=
+            '<button type="button" class="sk-tab" aria-pressed="false" data-d="' +
+            d.id +
+            '">' +
+            esc(d.name) +
+            "</button>";
+        });
+        $("skTabs").innerHTML = tHtml;
+
+        /* map rows */
+        function chip(s) {
+          return (
+            '<button type="button" class="sk-chip" data-id="' +
+            s.id +
+            '" data-lane="' +
+            s.lane +
+            '" aria-haspopup="dialog">' +
+            esc(s.name) +
+            (isCust(s)
+              ? '<span class="sk-dot" title="お客様にも提供"></span><span class="sr-only">（お客様にも提供）</span>'
+              : "") +
+            "</button>"
+          );
+        }
+        var mHtml = "";
+        DOMAINS.forEach(function (d, i) {
+          mHtml +=
+            '<div class="sk-row" data-d="' +
+            d.id +
+            '"><div class="sk-dom"><p class="sk-dom-no">' +
+            (i < 9 ? "0" : "") +
+            (i + 1) +
+            "</p><h3>" +
+            esc(d.name) +
+            "</h3><p>" +
+            esc(d.c) +
+            "</p></div>";
+          ["self", "duo", "auto"].forEach(function (ln) {
+            var list = SKILLS.filter(function (s) {
+              return s.d === d.id && s.lane === ln;
+            });
+            mHtml +=
+              '<div class="sk-cell' +
+              (list.length ? "" : " is-empty") +
+              '" data-lane="' +
+              ln +
+              '"><span class="sk-cell-lab">' +
+              LANES[ln].name +
+              "</span>" +
+              (list.length
+                ? list.map(chip).join("")
+                : '<span class="sk-none" aria-hidden="true">—</span>') +
+              "</div>";
+          });
+          mHtml += "</div>";
+        });
+        $("skMap").insertAdjacentHTML("beforeend", mHtml);
+
+        /* full list (details) */
+        function tags(s) {
+          return s.ev
+            .map(function (e) {
+              return "<li>" + esc(e) + "</li>";
+            })
+            .join("");
+        }
+        var cHtml = "";
+        DOMAINS.forEach(function (d, i) {
+          cHtml +=
+            '<p class="sk-cards-dom">' +
+            (i < 9 ? "0" : "") +
+            (i + 1) +
+            " — " +
+            esc(d.name) +
+            "｜" +
+            esc(d.c) +
+            '</p><div class="sk-cards">';
+          ["self", "duo", "auto"].forEach(function (ln) {
+            SKILLS.filter(function (s) {
+              return s.d === d.id && s.lane === ln;
+            }).forEach(function (s) {
+              cHtml +=
+                '<article class="sk-card" data-lane="' +
+                s.lane +
+                '"><p class="sk-card-lane">' +
+                LANES[s.lane].name +
+                "</p><h4>" +
+                esc(s.name) +
+                '</h4><p class="sk-what">' +
+                esc(s.what) +
+                '</p><p class="sk-log"><span class="sk-log-lab">LOG — どこで使ったか</span>' +
+                esc(s.log) +
+                '</p><ul class="sk-tags">' +
+                tags(s) +
+                "</ul>" +
+                (s.sys
+                  ? '<p class="sk-sys">SYSTEM ▸ ' + esc(s.sys) + "</p>"
+                  : "") +
+                "</article>";
+            });
+          });
+          cHtml += "</div>";
+        });
+        $("skCards").innerHTML = cHtml;
+
+        /* state + filtering */
+        var state = { p: null, d: "all", q: "" };
+        var rows = document.querySelectorAll("#skMap .sk-row");
+        var pBtns = document.querySelectorAll("#skPurposes .sk-pbtn");
+        var tBtns = document.querySelectorAll("#skTabs .sk-tab");
+        var recos = document.querySelectorAll("#skRecos .sk-reco");
+        function hay(s) {
+          return (
+            s.name +
+            " " +
+            s.what +
+            " " +
+            s.log +
+            " " +
+            domById[s.d].name +
+            " " +
+            LANES[s.lane].name +
+            " " +
+            s.sys
+          ).toLowerCase();
+        }
+        function apply() {
+          var q = state.q.replace(/^\s+|\s+$/g, "").toLowerCase();
+          var shown = 0,
+            lit = 0;
+          for (var r = 0; r < rows.length; r++) {
+            var row = rows[r],
+              d = row.getAttribute("data-d");
+            var rowOn = state.d === "all" || state.d === d,
+              rowShown = 0;
+            var chips = row.querySelectorAll(".sk-chip");
+            for (var c = 0; c < chips.length; c++) {
+              var s = byId[chips[c].getAttribute("data-id")];
+              var vis = rowOn && (!q || hay(s).indexOf(q) > -1);
+              chips[c].hidden = !vis;
+              var on = vis && !!state.p && s.p.indexOf(state.p) > -1;
+              chips[c].classList.toggle("is-lit", on);
+              chips[c].classList.toggle("is-dim", vis && !!state.p && !on);
+              if (vis) {
+                rowShown++;
+                shown++;
+              }
+              if (on) lit++;
+            }
+            row.hidden = !rowOn || rowShown === 0;
+          }
+          $("skEmpty").hidden = shown > 0;
+          for (var k = 0; k < recos.length; k++)
+            recos[k].hidden = recos[k].getAttribute("data-reco") !== state.p;
+          var msg =
+            "表示中 <b>" + shown + "</b> / " + SKILLS.length + " スキル";
+          if (state.d !== "all" && domById[state.d])
+            msg +=
+              "　｜　「" +
+              esc(domById[state.d].name) +
+              "」のみ。ほかの領域は上のタブで切り替え";
+          if (state.p)
+            msg +=
+              "　｜　「" +
+              esc(pById[state.p].label) +
+              "」に関係するスキル <b>" +
+              lit +
+              "</b> 件が点灯";
+          $("skStatus").innerHTML = msg;
+        }
+        function setDomain(id) {
+          state.d = id;
+          for (var x = 0; x < tBtns.length; x++)
+            tBtns[x].setAttribute(
+              "aria-pressed",
+              String(tBtns[x].getAttribute("data-d") === id),
+            );
+        }
+        function setPurpose(id) {
+          state.p = state.p === id ? null : id;
+          /* 目的を選んだら、全領域の点灯が見えるように「すべて」へ戻す */
+          if (state.p) setDomain("all");
+          for (var i = 0; i < pBtns.length; i++)
+            pBtns[i].setAttribute(
+              "aria-pressed",
+              String(pBtns[i].getAttribute("data-p") === state.p),
+            );
+          apply();
+        }
+        for (var i = 0; i < pBtns.length; i++) {
+          pBtns[i].addEventListener("click", function () {
+            setPurpose(this.getAttribute("data-p"));
+          });
+        }
+        for (var j = 0; j < tBtns.length; j++) {
+          tBtns[j].addEventListener("click", function () {
+            setDomain(this.getAttribute("data-d"));
+            apply();
+          });
+        }
+        $("skQ").addEventListener("input", function () {
+          state.q = this.value;
+          /* 言葉で探すときは全領域から探す */
+          if (state.q.replace(/^\s+|\s+$/g, "")) setDomain("all");
+          apply();
+        });
+        /* スマホは表が縦に長くなるので、最初は先頭の領域だけを見せる */
+        if (
+          window.matchMedia &&
+          window.matchMedia("(max-width: 660px)").matches
+        )
+          setDomain(DOMAINS[0].id);
+
+        /* dialog */
+        var dlg = $("skDlg");
+        function closeDlg() {
+          if (dlg.close) dlg.close();
+          else dlg.removeAttribute("open");
+        }
+        function openSkill(s) {
+          dlg.setAttribute("data-lane", s.lane);
+          $("skDlgDom").textContent = domById[s.d].name + "｜" + domById[s.d].c;
+          $("skDlgTitle").textContent = s.name;
+          $("skDlgLane").textContent = LANES[s.lane].name;
+          $("skDlgWhat").textContent = s.what;
+          $("skDlgLog").textContent = s.log;
+          $("skDlgTags").innerHTML = tags(s);
+          $("skDlgSys").textContent = s.sys ? "SYSTEM ▸ " + s.sys : "";
+          $("skDlgSys").hidden = !s.sys;
+          var ps = s.p.filter(function (id) {
+            return pById[id];
+          });
+          $("skDlgPs").innerHTML = ps.length
+            ? "<span>この目的のスキルを点ける ▸</span>" +
+              ps
+                .map(function (id) {
+                  return (
+                    '<button type="button" data-p="' +
+                    id +
+                    '">' +
+                    esc(pById[id].label) +
+                    "</button>"
+                  );
+                })
+                .join("")
+            : "";
+          if (dlg.showModal) dlg.showModal();
+          else dlg.setAttribute("open", "");
+        }
+        $("skMap").addEventListener("click", function (e) {
+          var b = e.target.closest ? e.target.closest(".sk-chip") : null;
+          if (b) openSkill(byId[b.getAttribute("data-id")]);
+        });
+        $("skDlgX").addEventListener("click", closeDlg);
+        dlg.addEventListener("click", function (e) {
+          if (e.target === dlg) {
+            closeDlg();
+            return;
+          }
+          var b = e.target.closest ? e.target.closest("#skDlgPs button") : null;
+          if (b) {
+            closeDlg();
+            if (state.p !== b.getAttribute("data-p"))
+              setPurpose(b.getAttribute("data-p"));
+            $("skPurposes").scrollIntoView({
+              behavior: "smooth",
+              block: "center",
+            });
+          }
+        });
+
+        apply();
+      })();
+    </script>
+    <script>
       (function () {
         var root = document.documentElement;
         var reduce =
@@ -2469,7 +4735,10 @@
         try {
           if (utm.utm_source)
             sessionStorage.setItem("comixUtm", JSON.stringify(utm));
-          else if (document.referrer && new URL(document.referrer).origin === "https://note.com") {
+          else if (
+            document.referrer &&
+            new URL(document.referrer).origin === "https://note.com"
+          ) {
             var article = new URL(document.referrer).pathname.match(
               /^\/comix_ceo162230\/n\/(n[0-9a-f]{12})\/?$/,
             );
@@ -2477,10 +4746,11 @@
               utm_source: "note",
               utm_medium: "referral",
               utm_campaign: "ai_consult_20261125",
-              utm_content: article ? article[1] + "_profile" : "profile_referral",
+              utm_content: article
+                ? article[1] + "_profile"
+                : "profile_referral",
             };
-          }
-          else utm = JSON.parse(sessionStorage.getItem("comixUtm") || "{}");
+          } else utm = JSON.parse(sessionStorage.getItem("comixUtm") || "{}");
         } catch (e) {}
         if (!utm.utm_source)
           utm = {
